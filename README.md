@@ -28,13 +28,14 @@ I'm Seyed. By training, an economist. By obsession, a programmer. Code *converge
 ```yaml
 Currently thinking about:
   - How does AI work
-  - Entering the world of backend metaverse
+  - what is BT.FW:IvsI0x1F0‌41C0‌6FF0A2‌0‌2‌81E0‌416‌05
   - Economic modeling on the computer
+  - What is the solution to Iran's economic problems?
 
 Always interested in:
   - Complexity hidden inside simple problems
   - Linux, Networking, and Backend
-  - Math
+  - Mathematics, Politics, and Philosophy
 ```
 
 ---
@@ -81,8 +82,8 @@ Always interested in:
 
 | Project | Stack | What it does |
 |--------|-------|-------------|
-| *(coming soon)* | — | — |
-
+| *Iran's Economic Model in Python* | pandas, numpy, sklearn, plotly | This model will forecast Iran's inflation based on the inputs |
+|--------|-------|-------------|
 ---
 
 ## `$ cat goals.md`
@@ -90,13 +91,13 @@ Always interested in:
 ```
 Short term ──────────────────────────────────────
   → BT.FW:IvsI0x1F0‌41C0‌6FF0A2‌0‌2‌81E0‌416‌05
-  → learn AI
+  → learn ML
   → Basijisu.ir
   → 
 
 Long term ───────────────────────────────────────
-  → 
-  → 
+  → I cannot say :)
+  → Obtaining a PhD in Economics
 ```
 
 ---
